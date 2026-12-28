@@ -46,7 +46,7 @@
 -------------------------------
 OS        : macOS Tahoe (M2 Pro)
 Editor    : Neovim (LazyVim) + tmux
-Terminal  : Alacritty
+Terminal  : Alacritty && Rex
 Shell     : Zsh (Oh My Zsh)
 Theme     : Tokyo Night 🔮
 Font      : JetBrains Mono Nerd Font
